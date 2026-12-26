@@ -40,7 +40,7 @@ Live demo: https://notforxelite.github.io/reaction-time-test/
 
 # images
 
-`![screenshot](screenshott.png)`
+![screenshot](screenshott.png)
 
 # thanks
 
