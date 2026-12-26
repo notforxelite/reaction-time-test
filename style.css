@@ -32,6 +32,7 @@ h1{
 	height:14em;
 	font-size:1.2em;
 	color:white;
+	touch-action:manipulation;
 
 }
 
