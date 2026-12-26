@@ -36,7 +36,7 @@ i was doing it tierd. with sleepy eyes
 # demo
 
 
-Live demo: https://notforxelite.github.io/reaction-time-tesr/
+Live demo: https://notforxelite.github.io/reaction-time-test/
 
 # images
 
